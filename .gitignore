@@ -1,0 +1,57 @@
+# Personal additions
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset files (too large for git)
+dataset/
+*.nii.gz
+
+# Model outputs and checkpoints
+output/
+*.ply
+*.pth
+*.ckpt
+
+# Cloned repositories (can be reinstalled)
+LEAP/
+TIGRE/
+tiny-cuda-nn/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.so
+*.egg
+
+# Generated figures
+figures/
+*.png
+*.jpg
+*.gif
+*.mp4
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.txt
+!requirements.txt
+!README*.md
+!QUICK_START.md
+
+# Temporary files
+*.tmp
+*.bak
+
